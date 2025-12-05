@@ -1,0 +1,5 @@
+{
+  "name": "CDMX Trip Planner",
+  "description": "A customized, interactive 4-day itinerary planner for Mexico City featuring public transport guides, safety tips, and AI-powered map assistance.",
+  "requestFramePermissions": []
+}
